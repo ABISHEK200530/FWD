@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.name {
+    font-weight: bold;
+    color: black;
+}
+
+.profile-pic {
+    margin-top: 30px;
+}
+
+.profile-pic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.profile-pic img:hover {
+    border: 5px solid green;
+}
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 70%;
+    background-color: white;
+}
+
+table, th, td {
+    border: 2px solid black;
+}
+
+th {
+    background-color: green;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
